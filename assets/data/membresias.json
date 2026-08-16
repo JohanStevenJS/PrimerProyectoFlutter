@@ -1,0 +1,23 @@
+[
+  {
+    "id": "mem-001",
+    "miembroId": "mie-045",
+    "miembroNombre": "Carlos Daza",
+    "plan": { "nombre": "Mensual Full", "precio": 80000 },
+    "estado": { "tipo": "activa", "fechaPago": "2026-08-01T14:00:00Z", "fechaVencimiento": "2026-09-01T14:00:00Z" }
+  },
+  {
+    "id": "mem-002",
+    "miembroId": "mie-102",
+    "miembroNombre": "Laura Mendoza",
+    "plan": { "nombre": "Mensual Basico", "precio": 50000 },
+    "estado": { "tipo": "vencida", "fechaVencimiento": "2026-07-15T14:00:00Z" }
+  },
+  {
+    "id": "mem-003",
+    "miembroId": "mie-078",
+    "miembroNombre": "Andres Rojas",
+    "plan": { "nombre": "Cortesia Staff", "precio": 0 },
+    "estado": { "tipo": "activa", "fechaPago": "2026-08-05T13:00:00Z", "fechaVencimiento": "2026-09-05T13:00:00Z" }
+  }
+]
