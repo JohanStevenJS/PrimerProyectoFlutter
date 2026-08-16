@@ -60,4 +60,19 @@ class Membresia {
 
   @override
   String toString() => 'Membresia($id, $miembroNombre, ${estado.etiqueta})';
+
+  bool get permiteAcceso => estado.permiteAcceso;
+
+  /// Días que faltan para vencer. Negativo si ya venció.
+  ///
+  /// El reloj entra como parámetro, no se lee dentro: con DateTime.now()
+  /// adentro, esta regla no se podría probar sin depender del día en que
+  /// se corra la prueba.
+  int diasParaVencer(DateTime ahora) {
+    final vencimiento = switch (estado) {
+      Activa(:final fechaVencimiento) => fechaVencimiento,
+      Vencida(:final fechaVencimiento) => fechaVencimiento,
+    };
+    return vencimiento.difference(ahora).inDays;
+  }
 }
